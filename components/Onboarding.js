@@ -140,11 +140,6 @@ const styles = StyleSheet.create({
   activeDot: {
     backgroundColor: '#00C851',
   },
-  footer: {
-    paddingHorizontal: 32,
-    paddingBottom: 32,
-    backgroundColor: '#FFFFFF',
-  },
   nextButton: {
     backgroundColor: '#00C851',
     borderRadius: 8,
